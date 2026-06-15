@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Royal Feast Caterers",
+    "location": "Mumbai",
+    "pricePerPlate": 850,
+    "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "Chinese"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Spice Garden",
+    "location": "Pune",
+    "pricePerPlate": 600,
+    "cuisines": [
+      "South Indian",
+      "North Indian"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "The Grand Kitchen",
+    "location": "Delhi",
+    "pricePerPlate": 1200,
+    "cuisines": [
+      "Continental",
+      "Italian",
+      "North Indian"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "name": "Coastal Flavors",
+    "location": "Goa",
+    "pricePerPlate": 750,
+    "cuisines": [
+      "Seafood",
+      "Goan",
+      "Portuguese"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "name": "Veggie Delight",
+    "location": "Bangalore",
+    "pricePerPlate": 500,
+    "cuisines": [
+      "South Indian",
+      "Vegan",
+      "Organic"
+    ],
+    "rating": 4
+  },
+  {
+    "id": 6,
+    "name": "Adittya",
+    "location": "Kalyan",
+    "pricePerPlate": 300,
+    "cuisines": [
+      "Indian",
+      "Chinese"
+    ],
+    "rating": 5
+  }
+]
