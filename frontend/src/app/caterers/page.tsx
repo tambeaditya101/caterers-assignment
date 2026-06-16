@@ -20,6 +20,7 @@ export default function CaterersPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    console.log('fetching caterers');
     fetch(`${deployedBackend}/api/caterers`)
       .then((res) => res.json())
       .then((data) => {
