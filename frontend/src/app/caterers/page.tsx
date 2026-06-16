@@ -11,6 +11,8 @@ type Caterer = {
   rating: number;
 };
 
+let deployedBackend = 'https://caterers-assignment.onrender.com';
+
 export default function CaterersPage() {
   const [caterers, setCaterers] = useState<Caterer[]>([]);
   const [search, setSearch] = useState('');
@@ -18,7 +20,7 @@ export default function CaterersPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('http://localhost:3000/api/caterers')
+    fetch(`${deployedBackend}/api/caterers`)
       .then((res) => res.json())
       .then((data) => {
         console.log('fetched caterers', data);
